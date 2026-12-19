@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dev News Report — 2026-12-19</title>
+<style>
+:root{
+  --bg:#0d1117; --panel:#161b22; --panel2:#1c2230; --border:#2d333b;
+  --fg:#c9d1d9; --dim:#8b949e; --link:#58a6ff; --mark:#3fb950;
+  --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: light){
+  :root{--bg:#f6f8fa; --panel:#fff; --panel2:#eef1f4; --border:#d0d7de;
+        --fg:#1f2328; --dim:#59636e; --link:#0969da; --mark:#1a7f37;}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:15px/1.55 -apple-system,'Segoe UI',sans-serif}
+a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline}
+code{font-family:var(--mono);background:var(--panel2);padding:1px 5px;border-radius:4px;font-size:.9em}
+.top{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(6px);border-bottom:1px solid var(--border)}
+.bar{max-width:980px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px;
+  font-family:var(--mono)}
+.bar h1{font-size:15px;margin:0;flex:1;text-align:center;white-space:nowrap;overflow:hidden;
+  text-overflow:ellipsis;letter-spacing:.5px}
+.bar h1 .d{color:var(--mark)}
+.nav{padding:5px 12px;border:1px solid var(--border);border-radius:6px;background:var(--panel);
+  font-size:13px;white-space:nowrap}
+.nav.off{opacity:.35;pointer-events:none}
+.secnav{max-width:980px;margin:0 auto;padding:0 16px 10px;display:flex;gap:8px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:12px}
+.secnav a{padding:3px 10px;border:1px solid var(--border);border-radius:99px;color:var(--dim)}
+.secnav a:hover{color:var(--fg);text-decoration:none;border-color:var(--dim)}
+main{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+.sec{margin:26px 0}
+.sec>h2{font-family:var(--mono);font-size:16px;margin:0 0 12px;display:flex;align-items:center;gap:8px;
+  scroll-margin-top:96px}
+.sec>h2 .rule{flex:1;height:1px;background:linear-gradient(90deg,hsl(var(--h) 60% 50%/.7),transparent)}
+.card{position:relative;display:flex;gap:14px;background:var(--panel);border:1px solid var(--border);
+  border-left:3px solid hsl(var(--h) 60% 50%);border-radius:8px;padding:14px;margin:10px 0}
+.card .txt{flex:1;min-width:0}
+.bm-btn{position:absolute;top:8px;right:8px;background:none;border:none;cursor:pointer;
+  font-size:18px;line-height:1;color:var(--dim);padding:2px 4px}
+.bm-btn:hover{color:#e3b341}
+.bm-btn.active{color:#e3b341}
+.card h3{margin:0 0 4px;font-size:15px;line-height:1.4}
+.meta{font-family:var(--mono);font-size:11.5px;color:var(--dim);margin-bottom:6px}
+.meta .src{color:hsl(var(--h) 55% 60%)}
+.body{font-size:14px;color:var(--fg)} .body em{color:var(--dim)}
+.thumb{flex:0 0 148px;height:96px;border-radius:6px;overflow:hidden;border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;background:var(--panel2)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb.ph{font-family:var(--mono);font-size:34px;font-weight:700;
+  color:hsl(var(--ph) 55% 62%);background:hsl(var(--ph) 45% 50%/.12)}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+a.day{display:flex;flex-direction:column;gap:2px;background:var(--panel);border:1px solid var(--border);
+  border-radius:8px;padding:10px 12px;color:var(--fg)}
+a.day:hover{border-color:var(--dim);text-decoration:none;background:var(--panel2)}
+a.day.latest{border-color:var(--mark)}
+.day .dnum{font-family:var(--mono);font-size:20px;font-weight:700}
+.day .dow{font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+.day .cnt{font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+.para{background:var(--panel);border:1px solid var(--border);border-left:3px solid hsl(var(--h) 60% 50%);
+  border-radius:8px;padding:12px 14px;margin:10px 0;font-size:14px}
+.intro{color:var(--dim);font-style:italic}
+footer{max-width:980px;margin:0 auto;padding:16px;color:var(--dim);font-family:var(--mono);
+  font-size:12px;border-top:1px solid var(--border);display:flex;gap:16px;flex-wrap:wrap;
+  align-items:center}
+footer a, footer label{color:var(--link);cursor:pointer}
+kbd{border:1px solid var(--border);border-radius:4px;padding:0 5px;background:var(--panel)}
+.bm-empty{color:var(--dim);font-style:italic}
+@media (max-width:640px){.thumb{flex-basis:96px;height:72px}.bar h1 .t{display:none}}
+</style>
+</head>
+<body data-prev="2026-12-18.html" data-next="">
+<div class="top"><div class="bar"><a class="nav" href="2026-12-18.html">&#9664; 2026-12-18</a>
+<h1><span class="t">DEV NEWS</span> <a class="d" href="archive.html" title="All days">2026-12-19</a></h1>
+<span class="nav off">none &#9654;</span></div>
+<nav class="secnav"><a href="#top-3-must-read">🔥 Top 3 (must read)</a><a href="#tools-releases">🛠 Tools &amp; releases</a><a href="#ai-for-developers">🤖 AI for developers</a><a href="#engineering-teams">👔 Engineering &amp; teams</a><a href="#for-me">🎯 For me</a><a href="#app-ideas-indie-builds">💡 App ideas &amp; indie builds</a><a href="#try-this">🎓 Try this</a><a href="archive.html">&#128197; All days</a><a href="bookmarks.html">&#9733; Bookmarks</a></nav></div>
+<main><section class="sec" id="top-3-must-read"><h2 style="--h:8">🔥 Top 3 (must read)<span class="rule"></span></h2><div class="card" style="--h:8"><button class="bm-btn" data-url="https://rss.com/podcasts/ship-it-weekly/3441033" data-title="Azure Storage Outage Hits Dozens of Regions, Vite Flaw Steals Claude Code &amp; Codex Logins, Redis GitHub Accounts Compromised &amp; OpenAI&#x27;s AI-Adapted NGINX Exploit" data-source="" data-section="Top 3 (must read)" data-report="2026-12-19" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://rss.com/podcasts/ship-it-weekly/3441033" target="_blank" rel="noopener">Azure Storage Outage Hits Dozens of Regions, Vite Flaw Steals Claude Code &amp; Codex Logins, Redis GitHub Accounts Compromised &amp; OpenAI&#x27;s AI-Adapted NGINX Exploit</a></h3><div class="meta">rss.com</div><div class="body">On Dec 13, an Azure Storage failure took down services in dozens of regions for about 11 hours, and for some customers the backup region failed too. Microsoft says one of its own security scans set off a hidden bug in the storage Host Agent. Also this week: attackers are using a critical Vite dev-server flaw (CVE-2026-140097), and one campaign uses it to steal Claude Code and Codex logins. Two Redis engineers&#x27; GitHub accounts were also compromised. <em>Why it matters:</em> Your web teams probably run Vite and use AI coding agents. Check for exposed dev servers now. The Azure story is also a real test case for multi-region failover plans.</div></div><div class="thumb ph" style="--ph:92">R</div></div><div class="card" style="--h:8"><button class="bm-btn" data-url="https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/" data-title="Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files" data-source="" data-section="Top 3 (must read)" data-report="2026-12-19" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/" target="_blank" rel="noopener">Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files</a></h3><div class="meta">kubernetes.io</div><div class="body">In Kubernetes v1.38, you can now set the file owner (UID) on <code>configMap</code>, <code>secret</code>, <code>downwardAPI</code> and <code>projected</code> volumes. The feature is now beta and on by default through the <code>AtomicWriteVolumeUserFields</code> feature gate. It fixes a common problem: some software needs strict file ownership, for example a MongoDB replica set. <em>Why it matters:</em> It removes a common workaround (init containers or chown scripts) when you run stateful services on Kubernetes.</div></div><div class="thumb ph" style="--ph:335">K</div></div><div class="card" style="--h:8"><button class="bm-btn" data-url="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/" data-title="Adding custom CodeQL queries to Code Scanning" data-source="" data-section="Top 3 (must read)" data-report="2026-12-19" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/" target="_blank" rel="noopener">Adding custom CodeQL queries to Code Scanning</a></h3><div class="meta">blog.github.com</div><div class="body">GitHub shows how to set options in Code Scanning&#x27;s advanced setup. It also shows how to add your own CodeQL queries. With custom queries, the scanner can catch patterns that are specific to your codebase. <em>Why it matters:</em> It is a cheap way to turn repeated code review comments into automatic CI checks for the whole team.</div></div><a class="thumb" href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/" target="_blank" rel="noopener"><img src="img/d5a31a414001c5dd.png" alt="" loading="lazy"></a></div></section><section class="sec" id="tools-releases"><h2 style="--h:212">🛠 Tools &amp; releases<span class="rule"></span></h2><div class="card" style="--h:212"><button class="bm-btn" data-url="https://www.cncf.io/blog/2026/12/18/istio-pqc-update/" data-title="Istio PQC Update" data-source="" data-section="Tools &amp; releases" data-report="2026-12-19" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://www.cncf.io/blog/2026/12/18/istio-pqc-update/" target="_blank" rel="noopener">Istio PQC Update</a></h3><div class="meta">cncf.io</div><div class="body">: Istio&#x27;s security and steering groups respond to a recent NSA advisory on post-quantum cryptography (encryption that stays safe against future quantum computers). They explain what it means for Istio. Useful if you run a service mesh.</div></div><a class="thumb" href="https://www.cncf.io/blog/2026/12/18/istio-pqc-update/" target="_blank" rel="noopener"><img src="img/152c8939b1f2e61a.png" alt="" loading="lazy"></a></div></section><section class="sec" id="ai-for-developers"><h2 style="--h:268">🤖 AI for developers<span class="rule"></span></h2><div class="card" style="--h:268"><button class="bm-btn" data-url="https://simonwillison.net/2026/Dec/18/hang-xu/" data-title="Quoting Hang Xu" data-source="" data-section="AI for developers" data-report="2026-12-19" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://simonwillison.net/2026/Dec/18/hang-xu/" target="_blank" rel="noopener">Quoting Hang Xu</a></h3><div class="meta">simonwillison.net</div><div class="body">: Older ways of building moved from a simple MVP to a complex product. AI design tools do the opposite: they produce something broad and complex first, so designers must actively cut it back. This is a useful way to think about AI-generated scope.</div></div><a class="thumb" href="https://simonwillison.net/2026/Dec/18/hang-xu/" target="_blank" rel="noopener"><img src="img/d9b1f9b0879d3545.webp" alt="" loading="lazy"></a></div></section><section class="sec" id="engineering-teams"><h2 style="--h:174">👔 Engineering &amp; teams<span class="rule"></span></h2><div class="card" style="--h:174"><button class="bm-btn" data-url="https://dev.to/calderhayes9638/identifying-the-api-account-behind-a-credential-during-a-media-key-drill-16kb" data-title="Identifying the API Account Behind a Credential During a Media Key Drill" data-source="" data-section="Engineering &amp; teams" data-report="2026-12-19" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://dev.to/calderhayes9638/identifying-the-api-account-behind-a-credential-during-a-media-key-drill-16kb" target="_blank" rel="noopener">Identifying the API Account Behind a Credential During a Media Key Drill</a></h3><div class="meta">dev.to</div><div class="body">: A clear pattern for leaked-key drills. Look up the credential on the server. Return only an account name or opaque ID and a redacted fingerprint. Log every lookup as an audit event. Never send the key itself to the dashboard.</div></div><a class="thumb" href="https://dev.to/calderhayes9638/identifying-the-api-account-behind-a-credential-during-a-media-key-drill-16kb" target="_blank" rel="noopener"><img src="img/c5500ab9aa527b5f.webp" alt="" loading="lazy"></a></div></section><section class="sec" id="for-me"><h2 style="--h:130">🎯 For me<span class="rule"></span></h2><div class="card" style="--h:130"><button class="bm-btn" data-url="https://dev.to/isabelle_dubuis_d858453d7/accepting-an-ai-consulting-handover-in-a-swiss-sme-3iae" data-title="Accepting an AI Consulting Handover in a Swiss SME" data-source="" data-section="For me" data-report="2026-12-19" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://dev.to/isabelle_dubuis_d858453d7/accepting-an-ai-consulting-handover-in-a-swiss-sme-3iae" target="_blank" rel="noopener">Accepting an AI Consulting Handover in a Swiss SME</a></h3><div class="meta">dev.to</div><div class="body">: A simple acceptance test for an AI handover. Before you accept it, ask someone who did not attend the workshop to run one approved task, trace the answer to an authorized source, and show what happens when that source is missing. If they cannot do this without the consultant&#x27;s private account, keep the work as a limited pilot. Useful for an EM who is checking how ready a team is to adopt AI.</div></div><a class="thumb" href="https://dev.to/isabelle_dubuis_d858453d7/accepting-an-ai-consulting-handover-in-a-swiss-sme-3iae" target="_blank" rel="noopener"><img src="img/bc1c263037a9ff5c.webp" alt="" loading="lazy"></a></div></section><section class="sec" id="app-ideas-indie-builds"><h2 style="--h:48">💡 App ideas &amp; indie builds<span class="rule"></span></h2><div class="card" style="--h:48"><button class="bm-btn" data-url="https://github.com/V3sr/chonk.cpp" data-title="chonk.cpp — 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)" data-source="" data-section="App ideas &amp; indie builds" data-report="2026-12-19" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://github.com/V3sr/chonk.cpp" target="_blank" rel="noopener">chonk.cpp — 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</a></h3><div class="meta">github.com</div><div class="body">(<a href="https://news.ycombinator.com/item?id=50956530" target="_blank" rel="noopener">HN</a>): A tool for running a large (95B) model fast on a single consumer GPU. It solves a real problem: running big models locally without costly hardware. The idea to borrow is to take something &quot;only for big budgets&quot; and make it run on gear people already have.</div></div><a class="thumb" href="https://github.com/V3sr/chonk.cpp" target="_blank" rel="noopener"><img src="img/4dd9438ca9419504.png" alt="" loading="lazy"></a></div><div class="card" style="--h:48"><button class="bm-btn" data-url="https://www.fredrin.com" data-title="Fredrin.com — The Multiplayer Software Factory" data-source="" data-section="App ideas &amp; indie builds" data-report="2026-12-19" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://www.fredrin.com" target="_blank" rel="noopener">Fredrin.com — The Multiplayer Software Factory</a></h3><div class="meta">fredrin.com</div><div class="body">(<a href="https://news.ycombinator.com/item?id=50948678" target="_blank" rel="noopener">HN</a>): Pitched as a &quot;multiplayer software factory&quot;, which suggests a shared space where several people build software together. The HN thread (35 comments) is worth reading to see how people react to collaborative build tools.</div></div><a class="thumb" href="https://www.fredrin.com" target="_blank" rel="noopener"><img src="img/9d9a1cfcdf89ef77.png" alt="" loading="lazy"></a></div></section><section class="sec" id="try-this"><h2 style="--h:320">🎓 Try this<span class="rule"></span></h2><div class="card" style="--h:320"><button class="bm-btn" data-url="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/" data-title="llm-openai-via-codex 0.1a1" data-source="" data-section="Try this" data-report="2026-12-19" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/" target="_blank" rel="noopener">llm-openai-via-codex 0.1a1</a></h3><div class="meta">simonwillison.net</div><div class="body">: A plugin for the <code>llm</code> CLI. It uses your existing OpenAI Codex/ChatGPT session to reach models, and bills them to the subscription you already pay for. Install it to script quick model calls from the terminal without a separate API key.</div></div><div class="thumb ph" style="--ph:131">S</div></div></section></main>
+<footer><span>source: ../20261219-AI-news-reports.md</span>
+<a href="#" onclick="bmExport();return false;">Export bookmarks.json</a>
+<label>Import<input type="file" accept="application/json" style="display:none" onchange="bmImportFile(this)"></label>
+<span><kbd>&#8592;</kbd>/<kbd>&#8594;</kbd> change day</span></footer>
+<script>
+document.addEventListener('keydown',function(e){
+  if(e.metaKey||e.ctrlKey||e.altKey)return;
+  var b=document.body;
+  if(e.key==='ArrowLeft'&&b.dataset.prev)location.href=b.dataset.prev;
+  if(e.key==='ArrowRight'&&b.dataset.next)location.href=b.dataset.next;
+});
+
+var BM_KEY='ai-news-bookmarks-v1';
+function bmLoad(){try{return JSON.parse(localStorage.getItem(BM_KEY)||'{}');}catch(e){return {};}}
+function bmSave(o){localStorage.setItem(BM_KEY,JSON.stringify(o));}
+function bmEsc(s){var d=document.createElement('div');d.textContent=s||'';return d.innerHTML;}
+function bmToggle(btn){
+  var url=btn.dataset.url, bm=bmLoad();
+  if(bm[url]){
+    delete bm[url]; btn.classList.remove('active'); btn.textContent='\u2606';
+  }else{
+    bm[url]={title:btn.dataset.title,url:url,source:btn.dataset.source,
+      section:btn.dataset.section,report:btn.dataset.report,
+      saved:new Date().toISOString().slice(0,10)};
+    btn.classList.add('active'); btn.textContent='\u2605';
+  }
+  bmSave(bm);
+  if(document.body.dataset.page==='bookmarks') bmRender();
+}
+function bmMarkAll(){
+  var bm=bmLoad();
+  document.querySelectorAll('.bm-btn').forEach(function(btn){
+    if(bm[btn.dataset.url]){btn.classList.add('active'); btn.textContent='\u2605';}
+  });
+}
+function bmExport(){
+  var bm=bmLoad();
+  var list=Object.keys(bm).map(function(k){return bm[k];})
+    .sort(function(a,b){return (b.saved||'').localeCompare(a.saved||'');});
+  var blob=new Blob([JSON.stringify(list,null,2)+'\n'],{type:'application/json'});
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob); a.download='bookmarks.json';
+  document.body.appendChild(a); a.click(); a.remove();
+}
+function bmImportFile(input){
+  var f=input.files[0]; if(!f) return;
+  var reader=new FileReader();
+  reader.onload=function(){
+    try{
+      var list=JSON.parse(reader.result);
+      var bm=bmLoad();
+      list.forEach(function(it){ if(it && it.url) bm[it.url]=it; });
+      bmSave(bm); bmMarkAll();
+      if(document.body.dataset.page==='bookmarks') bmRender();
+      alert('Imported '+list.length+' bookmark(s).');
+    }catch(e){ alert('Could not read file: '+e.message); }
+  };
+  reader.readAsText(f);
+  input.value='';
+}
+function bmRender(){
+  var list=document.getElementById('bm-list');
+  if(!list) return;
+  var bm=bmLoad();
+  var items=Object.keys(bm).map(function(k){return bm[k];})
+    .sort(function(a,b){return (b.saved||'').localeCompare(a.saved||'');});
+  if(!items.length){
+    list.innerHTML='<p class="bm-empty">No bookmarks yet. Star an item on a report page.</p>';
+    return;
+  }
+  list.innerHTML=items.map(function(it){
+    var dom=''; try{ dom=new URL(it.url).hostname.replace(/^www\./,''); }catch(e){}
+    var meta=[it.source, dom, it.report?('from '+it.report):'', 'saved '+(it.saved||'')]
+      .filter(Boolean).join(' \u00b7 ');
+    return '<div class="card" style="--h:210"><div class="txt">'
+      +'<h3><a href="'+bmEsc(it.url)+'" target="_blank" rel="noopener">'+bmEsc(it.title)+'</a></h3>'
+      +'<div class="meta">'+bmEsc(meta)+'</div></div>'
+      +'<button class="bm-btn active" data-url="'+bmEsc(it.url)+'" onclick="bmToggle(this)" '
+      +'title="Remove bookmark">\u2605</button></div>';
+  }).join('');
+}
+bmMarkAll();
+bmRender();
+</script>
+</body></html>
