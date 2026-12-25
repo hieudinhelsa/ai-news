@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dev News Report — 2026-12-18</title>
+<style>
+:root{
+  --bg:#0d1117; --panel:#161b22; --panel2:#1c2230; --border:#2d333b;
+  --fg:#c9d1d9; --dim:#8b949e; --link:#58a6ff; --mark:#3fb950;
+  --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: light){
+  :root{--bg:#f6f8fa; --panel:#fff; --panel2:#eef1f4; --border:#d0d7de;
+        --fg:#1f2328; --dim:#59636e; --link:#0969da; --mark:#1a7f37;}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:15px/1.55 -apple-system,'Segoe UI',sans-serif}
+a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline}
+code{font-family:var(--mono);background:var(--panel2);padding:1px 5px;border-radius:4px;font-size:.9em}
+.top{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(6px);border-bottom:1px solid var(--border)}
+.bar{max-width:980px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px;
+  font-family:var(--mono)}
+.bar h1{font-size:15px;margin:0;flex:1;text-align:center;white-space:nowrap;overflow:hidden;
+  text-overflow:ellipsis;letter-spacing:.5px}
+.bar h1 .d{color:var(--mark)}
+.nav{padding:5px 12px;border:1px solid var(--border);border-radius:6px;background:var(--panel);
+  font-size:13px;white-space:nowrap}
+.nav.off{opacity:.35;pointer-events:none}
+.secnav{max-width:980px;margin:0 auto;padding:0 16px 10px;display:flex;gap:8px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:12px}
+.secnav a{padding:3px 10px;border:1px solid var(--border);border-radius:99px;color:var(--dim)}
+.secnav a:hover{color:var(--fg);text-decoration:none;border-color:var(--dim)}
+main{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+.sec{margin:26px 0}
+.sec>h2{font-family:var(--mono);font-size:16px;margin:0 0 12px;display:flex;align-items:center;gap:8px;
+  scroll-margin-top:96px}
+.sec>h2 .rule{flex:1;height:1px;background:linear-gradient(90deg,hsl(var(--h) 60% 50%/.7),transparent)}
+.card{position:relative;display:flex;gap:14px;background:var(--panel);border:1px solid var(--border);
+  border-left:3px solid hsl(var(--h) 60% 50%);border-radius:8px;padding:14px;margin:10px 0}
+.card .txt{flex:1;min-width:0}
+.bm-btn{position:absolute;top:8px;right:8px;background:none;border:none;cursor:pointer;
+  font-size:18px;line-height:1;color:var(--dim);padding:2px 4px}
+.bm-btn:hover{color:#e3b341}
+.bm-btn.active{color:#e3b341}
+.card h3{margin:0 0 4px;font-size:15px;line-height:1.4}
+.meta{font-family:var(--mono);font-size:11.5px;color:var(--dim);margin-bottom:6px}
+.meta .src{color:hsl(var(--h) 55% 60%)}
+.body{font-size:14px;color:var(--fg)} .body em{color:var(--dim)}
+.thumb{flex:0 0 148px;height:96px;border-radius:6px;overflow:hidden;border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;background:var(--panel2)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb.ph{font-family:var(--mono);font-size:34px;font-weight:700;
+  color:hsl(var(--ph) 55% 62%);background:hsl(var(--ph) 45% 50%/.12)}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+a.day{display:flex;flex-direction:column;gap:2px;background:var(--panel);border:1px solid var(--border);
+  border-radius:8px;padding:10px 12px;color:var(--fg)}
+a.day:hover{border-color:var(--dim);text-decoration:none;background:var(--panel2)}
+a.day.latest{border-color:var(--mark)}
+.day .dnum{font-family:var(--mono);font-size:20px;font-weight:700}
+.day .dow{font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+.day .cnt{font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+.para{background:var(--panel);border:1px solid var(--border);border-left:3px solid hsl(var(--h) 60% 50%);
+  border-radius:8px;padding:12px 14px;margin:10px 0;font-size:14px}
+.intro{color:var(--dim);font-style:italic}
+footer{max-width:980px;margin:0 auto;padding:16px;color:var(--dim);font-family:var(--mono);
+  font-size:12px;border-top:1px solid var(--border);display:flex;gap:16px;flex-wrap:wrap;
+  align-items:center}
+footer a, footer label{color:var(--link);cursor:pointer}
+kbd{border:1px solid var(--border);border-radius:4px;padding:0 5px;background:var(--panel)}
+.bm-empty{color:var(--dim);font-style:italic}
+@media (max-width:640px){.thumb{flex-basis:96px;height:72px}.bar h1 .t{display:none}}
+</style>
+</head>
+<body data-prev="2026-12-17.html" data-next="2026-12-19.html">
+<div class="top"><div class="bar"><a class="nav" href="2026-12-17.html">&#9664; 2026-12-17</a>
+<h1><span class="t">DEV NEWS</span> <a class="d" href="archive.html" title="All days">2026-12-18</a></h1>
+<a class="nav" href="2026-12-19.html">2026-12-19 &#9654;</a></div>
+<nav class="secnav"><a href="#top-3-must-read">🔥 Top 3 (must read)</a><a href="#tools-releases">🛠 Tools &amp; releases</a><a href="#ai-for-developers">🤖 AI for developers</a><a href="#for-me">🎯 For me</a><a href="#app-ideas-indie-builds">💡 App ideas &amp; indie builds</a><a href="#try-this">🎓 Try this</a><a href="archive.html">&#128197; All days</a><a href="bookmarks.html">&#9733; Bookmarks</a></nav></div>
+<main><section class="sec" id="top-3-must-read"><h2 style="--h:8">🔥 Top 3 (must read)<span class="rule"></span></h2><div class="card" style="--h:8"><button class="bm-btn" data-url="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/" data-title="How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day" data-source="" data-section="Top 3 (must read)" data-report="2026-12-18" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/" target="_blank" rel="noopener">How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</a></h3><div class="meta">blog.github.com</div><div class="body">GitHub answers the top questions from Copilot Day, starting with how Copilot Fusion chooses which model to use. It also covers how to tune Copilot code reviews, how to build automations, and how to keep AI costs predictable. <em>Why it matters:</em> Code review tuning and cost control are the two things an EM needs to settle before rolling Copilot out to a whole team.</div></div><a class="thumb" href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/" target="_blank" rel="noopener"><img src="img/60eecbf2d5b02663.png" alt="" loading="lazy"></a></div><div class="card" style="--h:8"><button class="bm-btn" data-url="https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/" data-title="Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta" data-source="" data-section="Top 3 (must read)" data-report="2026-12-18" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/" target="_blank" rel="noopener">Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta</a></h3><div class="meta">kubernetes.io</div><div class="body">In v1.38, topology-aware scheduling and the CompositePodGroup API move to beta. This lets kube-scheduler treat a group of Pods as one unit: it places them all or none, keeps them close on the network, and preempts them together. <em>Why it matters:</em> This is a real change in scheduling for batch and distributed workloads, which is the cloud and infrastructure area you follow.</div></div><div class="thumb ph" style="--ph:335">K</div></div><div class="card" style="--h:8"><button class="bm-btn" data-url="https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution" data-title="FanOut and FanIn: Two Shapes of Distribution" data-source="" data-section="Top 3 (must read)" data-report="2026-12-18" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution" target="_blank" rel="noopener">FanOut and FanIn: Two Shapes of Distribution</a></h3><div class="meta">blog.bytebytego.com</div><div class="body">ByteByteGo looks at fan-out and fan-in in detail. These are the two basic ways work gets split across a distributed system and then joined back together. <em>Why it matters:</em> These are core system design patterns. They are useful for your own backend design and as a shared language in design reviews and interviews.</div></div><a class="thumb" href="https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution" target="_blank" rel="noopener"><img src="img/fa7ca76813d9ca30.jpg" alt="" loading="lazy"></a></div></section><section class="sec" id="tools-releases"><h2 style="--h:212">🛠 Tools &amp; releases<span class="rule"></span></h2><div class="card" style="--h:212"><button class="bm-btn" data-url="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0" data-title="Node.js 27.0.0-alpha.0.4.0 (Alpha)" data-source="" data-section="Tools &amp; releases" data-report="2026-12-18" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0" target="_blank" rel="noopener">Node.js 27.0.0-alpha.0.4.0 (Alpha)</a></h3><div class="meta">nodejs.org</div><div class="body">is a new alpha build on the way to the next major Node.js release.</div></div><a class="thumb" href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0" target="_blank" rel="noopener"><img src="img/c8fbce3971d81e23.png" alt="" loading="lazy"></a></div><div class="card" style="--h:212"><button class="bm-btn" data-url="https://nodejs.org/en/blog/release/v26.15.1" data-title="Node.js 26.15.1 (LTS)" data-source="" data-section="Tools &amp; releases" data-report="2026-12-18" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://nodejs.org/en/blog/release/v26.15.1" target="_blank" rel="noopener">Node.js 26.15.1 (LTS)</a></h3><div class="meta">nodejs.org</div><div class="body">is a patch release on the current LTS line.</div></div><a class="thumb" href="https://nodejs.org/en/blog/release/v26.15.1" target="_blank" rel="noopener"><img src="img/832ffc49d85c60ca.png" alt="" loading="lazy"></a></div></section><section class="sec" id="ai-for-developers"><h2 style="--h:268">🤖 AI for developers<span class="rule"></span></h2><div class="card" style="--h:268"><button class="bm-btn" data-url="https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/" data-title="The Pulse: Anthropic &amp; Microsoft teaming up to stop capable open models?" data-source="" data-section="AI for developers" data-report="2026-12-18" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/" target="_blank" rel="noopener">The Pulse: Anthropic &amp; Microsoft teaming up to stop capable open models?</a></h3><div class="meta">blog.pragmaticengineer.com</div><div class="body">says leading closed AI companies are lobbying for tough rules on open models. It covers TRACE, an early US bill that has been drafted.</div></div><a class="thumb" href="https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/" target="_blank" rel="noopener"><img src="img/0f2f6b7ba1a1140a.png" alt="" loading="lazy"></a></div></section><section class="sec" id="for-me"><h2 style="--h:130">🎯 For me<span class="rule"></span></h2><div class="card" style="--h:130"><button class="bm-btn" data-url="https://dev.to/hostingpodium/designing-isolated-document-resume-extraction-apis-for-scale-86b" data-title="Designing Isolated Document &amp; Resume Extraction APIs for Scale" data-source="" data-section="For me" data-report="2026-12-18" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://dev.to/hostingpodium/designing-isolated-document-resume-extraction-apis-for-scale-86b" target="_blank" rel="noopener">Designing Isolated Document &amp; Resume Extraction APIs for Scale</a></h3><div class="meta">dev.to</div><div class="body">is a design guide for an ingestion API. It covers async worker queues, SSRF isolation, formula safety and deduplication.</div></div><a class="thumb" href="https://dev.to/hostingpodium/designing-isolated-document-resume-extraction-apis-for-scale-86b" target="_blank" rel="noopener"><img src="img/3dc50e5e3efec8c3.webp" alt="" loading="lazy"></a></div></section><section class="sec" id="app-ideas-indie-builds"><h2 style="--h:48">💡 App ideas &amp; indie builds<span class="rule"></span></h2><div class="card" style="--h:48"><button class="bm-btn" data-url="https://whiteboard.build/" data-title="Whiteboard (YC W26)" data-source="" data-section="App ideas &amp; indie builds" data-report="2026-12-18" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://whiteboard.build/" target="_blank" rel="noopener">Whiteboard (YC W26)</a></h3><div class="meta">whiteboard.build</div><div class="body">(<a href="https://news.ycombinator.com/item?id=50941287" target="_blank" rel="noopener">HN</a>) is code review built for very large PRs (around 10k lines). It targets a common pain: huge PRs, often written by AI agents, that no human can review well line by line. It is a good idea to borrow from as AI makes PRs bigger.</div></div><a class="thumb" href="https://whiteboard.build/" target="_blank" rel="noopener"><img src="img/5810c468e3602412.png" alt="" loading="lazy"></a></div><div class="card" style="--h:48"><button class="bm-btn" data-url="https://lukstei.com/dsh-plugins/" data-title="DeepSeek Harness Plugins" data-source="" data-section="App ideas &amp; indie builds" data-report="2026-12-18" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://lukstei.com/dsh-plugins/" target="_blank" rel="noopener">DeepSeek Harness Plugins</a></h3><div class="meta">lukstei.com</div><div class="body">(<a href="https://news.ycombinator.com/item?id=50943885" target="_blank" rel="noopener">HN</a>) adds Kanban, handoff, sidecar and YAML workflow plugins to a DeepSeek coding harness. The problem it solves is keeping agent work organized and passing tasks cleanly between steps. These are ideas you could copy into your own agent setup.</div></div><div class="thumb ph" style="--ph:15">L</div></div><div class="card" style="--h:48"><button class="bm-btn" data-url="https://github.com/FedNazar/KittenRed" data-title="Kitten Red" data-source="" data-section="App ideas &amp; indie builds" data-report="2026-12-18" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://github.com/FedNazar/KittenRed" target="_blank" rel="noopener">Kitten Red</a></h3><div class="meta">github.com</div><div class="body">(<a href="https://news.ycombinator.com/item?id=50944081" target="_blank" rel="noopener">HN</a>) is a compression library. It claims compression ratios close to zlib -9 and decode speed like LZ4. This addresses the usual choice between small files and fast reads.</div></div><a class="thumb" href="https://github.com/FedNazar/KittenRed" target="_blank" rel="noopener"><img src="img/d4707c24b5a45d51.png" alt="" loading="lazy"></a></div><div class="card" style="--h:48"><button class="bm-btn" data-url="https://www.impulselabs.ai/" data-title="Impulse Labs ML engineer agent" data-source="" data-section="App ideas &amp; indie builds" data-report="2026-12-18" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://www.impulselabs.ai/" target="_blank" rel="noopener">Impulse Labs ML engineer agent</a></h3><div class="meta">impulselabs.ai</div><div class="body">(<a href="https://news.ycombinator.com/item?id=50936869" target="_blank" rel="noopener">HN</a>) is an agent that does ML engineering work. The team says it topped OpenAI&#x27;s MLE-bench. It aims to automate the slow loop of building and tuning ML models.</div></div><a class="thumb" href="https://www.impulselabs.ai/" target="_blank" rel="noopener"><img src="img/af7dffea43c9a2ed.png" alt="" loading="lazy"></a></div></section><section class="sec" id="try-this"><h2 style="--h:320">🎓 Try this<span class="rule"></span></h2><div class="para" style="--h:320"><strong>Content moderation with a strict JSON schema:</strong> <a href="https://dev.to/ironspiredraven77/how-to-use-a-content-moderation-api-without-a-dedicated-endpoint-json-schema-triage-154l" target="_blank" rel="noopener">this guide</a> uses a chat completions call with a strict JSON schema that returns only <code>allow</code>, <code>review</code> or <code>block</code>. It saves that decision next to the support ticket and uses it as the retry boundary. You can use the same pattern for any LLM classification step in a backend.</div></section></main>
+<footer><span>source: ../20261218-AI-news-reports.md</span>
+<a href="#" onclick="bmExport();return false;">Export bookmarks.json</a>
+<label>Import<input type="file" accept="application/json" style="display:none" onchange="bmImportFile(this)"></label>
+<span><kbd>&#8592;</kbd>/<kbd>&#8594;</kbd> change day</span></footer>
+<script>
+document.addEventListener('keydown',function(e){
+  if(e.metaKey||e.ctrlKey||e.altKey)return;
+  var b=document.body;
+  if(e.key==='ArrowLeft'&&b.dataset.prev)location.href=b.dataset.prev;
+  if(e.key==='ArrowRight'&&b.dataset.next)location.href=b.dataset.next;
+});
+
+var BM_KEY='ai-news-bookmarks-v1';
+function bmLoad(){try{return JSON.parse(localStorage.getItem(BM_KEY)||'{}');}catch(e){return {};}}
+function bmSave(o){localStorage.setItem(BM_KEY,JSON.stringify(o));}
+function bmEsc(s){var d=document.createElement('div');d.textContent=s||'';return d.innerHTML;}
+function bmToggle(btn){
+  var url=btn.dataset.url, bm=bmLoad();
+  if(bm[url]){
+    delete bm[url]; btn.classList.remove('active'); btn.textContent='\u2606';
+  }else{
+    bm[url]={title:btn.dataset.title,url:url,source:btn.dataset.source,
+      section:btn.dataset.section,report:btn.dataset.report,
+      saved:new Date().toISOString().slice(0,10)};
+    btn.classList.add('active'); btn.textContent='\u2605';
+  }
+  bmSave(bm);
+  if(document.body.dataset.page==='bookmarks') bmRender();
+}
+function bmMarkAll(){
+  var bm=bmLoad();
+  document.querySelectorAll('.bm-btn').forEach(function(btn){
+    if(bm[btn.dataset.url]){btn.classList.add('active'); btn.textContent='\u2605';}
+  });
+}
+function bmExport(){
+  var bm=bmLoad();
+  var list=Object.keys(bm).map(function(k){return bm[k];})
+    .sort(function(a,b){return (b.saved||'').localeCompare(a.saved||'');});
+  var blob=new Blob([JSON.stringify(list,null,2)+'\n'],{type:'application/json'});
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob); a.download='bookmarks.json';
+  document.body.appendChild(a); a.click(); a.remove();
+}
+function bmImportFile(input){
+  var f=input.files[0]; if(!f) return;
+  var reader=new FileReader();
+  reader.onload=function(){
+    try{
+      var list=JSON.parse(reader.result);
+      var bm=bmLoad();
+      list.forEach(function(it){ if(it && it.url) bm[it.url]=it; });
+      bmSave(bm); bmMarkAll();
+      if(document.body.dataset.page==='bookmarks') bmRender();
+      alert('Imported '+list.length+' bookmark(s).');
+    }catch(e){ alert('Could not read file: '+e.message); }
+  };
+  reader.readAsText(f);
+  input.value='';
+}
+function bmRender(){
+  var list=document.getElementById('bm-list');
+  if(!list) return;
+  var bm=bmLoad();
+  var items=Object.keys(bm).map(function(k){return bm[k];})
+    .sort(function(a,b){return (b.saved||'').localeCompare(a.saved||'');});
+  if(!items.length){
+    list.innerHTML='<p class="bm-empty">No bookmarks yet. Star an item on a report page.</p>';
+    return;
+  }
+  list.innerHTML=items.map(function(it){
+    var dom=''; try{ dom=new URL(it.url).hostname.replace(/^www\./,''); }catch(e){}
+    var meta=[it.source, dom, it.report?('from '+it.report):'', 'saved '+(it.saved||'')]
+      .filter(Boolean).join(' \u00b7 ');
+    return '<div class="card" style="--h:210"><div class="txt">'
+      +'<h3><a href="'+bmEsc(it.url)+'" target="_blank" rel="noopener">'+bmEsc(it.title)+'</a></h3>'
+      +'<div class="meta">'+bmEsc(meta)+'</div></div>'
+      +'<button class="bm-btn active" data-url="'+bmEsc(it.url)+'" onclick="bmToggle(this)" '
+      +'title="Remove bookmark">\u2605</button></div>';
+  }).join('');
+}
+bmMarkAll();
+bmRender();
+</script>
+</body></html>

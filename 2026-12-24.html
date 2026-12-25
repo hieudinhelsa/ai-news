@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dev News Report — 2026-12-24</title>
+<style>
+:root{
+  --bg:#0d1117; --panel:#161b22; --panel2:#1c2230; --border:#2d333b;
+  --fg:#c9d1d9; --dim:#8b949e; --link:#58a6ff; --mark:#3fb950;
+  --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: light){
+  :root{--bg:#f6f8fa; --panel:#fff; --panel2:#eef1f4; --border:#d0d7de;
+        --fg:#1f2328; --dim:#59636e; --link:#0969da; --mark:#1a7f37;}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:15px/1.55 -apple-system,'Segoe UI',sans-serif}
+a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline}
+code{font-family:var(--mono);background:var(--panel2);padding:1px 5px;border-radius:4px;font-size:.9em}
+.top{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(6px);border-bottom:1px solid var(--border)}
+.bar{max-width:980px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px;
+  font-family:var(--mono)}
+.bar h1{font-size:15px;margin:0;flex:1;text-align:center;white-space:nowrap;overflow:hidden;
+  text-overflow:ellipsis;letter-spacing:.5px}
+.bar h1 .d{color:var(--mark)}
+.nav{padding:5px 12px;border:1px solid var(--border);border-radius:6px;background:var(--panel);
+  font-size:13px;white-space:nowrap}
+.nav.off{opacity:.35;pointer-events:none}
+.secnav{max-width:980px;margin:0 auto;padding:0 16px 10px;display:flex;gap:8px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:12px}
+.secnav a{padding:3px 10px;border:1px solid var(--border);border-radius:99px;color:var(--dim)}
+.secnav a:hover{color:var(--fg);text-decoration:none;border-color:var(--dim)}
+main{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+.sec{margin:26px 0}
+.sec>h2{font-family:var(--mono);font-size:16px;margin:0 0 12px;display:flex;align-items:center;gap:8px;
+  scroll-margin-top:96px}
+.sec>h2 .rule{flex:1;height:1px;background:linear-gradient(90deg,hsl(var(--h) 60% 50%/.7),transparent)}
+.card{position:relative;display:flex;gap:14px;background:var(--panel);border:1px solid var(--border);
+  border-left:3px solid hsl(var(--h) 60% 50%);border-radius:8px;padding:14px;margin:10px 0}
+.card .txt{flex:1;min-width:0}
+.bm-btn{position:absolute;top:8px;right:8px;background:none;border:none;cursor:pointer;
+  font-size:18px;line-height:1;color:var(--dim);padding:2px 4px}
+.bm-btn:hover{color:#e3b341}
+.bm-btn.active{color:#e3b341}
+.card h3{margin:0 0 4px;font-size:15px;line-height:1.4}
+.meta{font-family:var(--mono);font-size:11.5px;color:var(--dim);margin-bottom:6px}
+.meta .src{color:hsl(var(--h) 55% 60%)}
+.body{font-size:14px;color:var(--fg)} .body em{color:var(--dim)}
+.thumb{flex:0 0 148px;height:96px;border-radius:6px;overflow:hidden;border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;background:var(--panel2)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb.ph{font-family:var(--mono);font-size:34px;font-weight:700;
+  color:hsl(var(--ph) 55% 62%);background:hsl(var(--ph) 45% 50%/.12)}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+a.day{display:flex;flex-direction:column;gap:2px;background:var(--panel);border:1px solid var(--border);
+  border-radius:8px;padding:10px 12px;color:var(--fg)}
+a.day:hover{border-color:var(--dim);text-decoration:none;background:var(--panel2)}
+a.day.latest{border-color:var(--mark)}
+.day .dnum{font-family:var(--mono);font-size:20px;font-weight:700}
+.day .dow{font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+.day .cnt{font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+.para{background:var(--panel);border:1px solid var(--border);border-left:3px solid hsl(var(--h) 60% 50%);
+  border-radius:8px;padding:12px 14px;margin:10px 0;font-size:14px}
+.intro{color:var(--dim);font-style:italic}
+footer{max-width:980px;margin:0 auto;padding:16px;color:var(--dim);font-family:var(--mono);
+  font-size:12px;border-top:1px solid var(--border);display:flex;gap:16px;flex-wrap:wrap;
+  align-items:center}
+footer a, footer label{color:var(--link);cursor:pointer}
+kbd{border:1px solid var(--border);border-radius:4px;padding:0 5px;background:var(--panel)}
+.bm-empty{color:var(--dim);font-style:italic}
+@media (max-width:640px){.thumb{flex-basis:96px;height:72px}.bar h1 .t{display:none}}
+</style>
+</head>
+<body data-prev="2026-12-23.html" data-next="2026-12-25.html">
+<div class="top"><div class="bar"><a class="nav" href="2026-12-23.html">&#9664; 2026-12-23</a>
+<h1><span class="t">DEV NEWS</span> <a class="d" href="archive.html" title="All days">2026-12-24</a></h1>
+<a class="nav" href="2026-12-25.html">2026-12-25 &#9654;</a></div>
+<nav class="secnav"><a href="#top-3-must-read">🔥 Top 3 (must read)</a><a href="#tools-releases">🛠 Tools &amp; releases</a><a href="#ai-for-developers">🤖 AI for developers</a><a href="#engineering-teams">👔 Engineering &amp; teams</a><a href="#for-me">🎯 For me</a><a href="#app-ideas-indie-builds">💡 App ideas &amp; indie builds</a><a href="#try-this">🎓 Try this</a><a href="archive.html">&#128197; All days</a><a href="bookmarks.html">&#9733; Bookmarks</a></nav></div>
+<main><section class="sec" id="top-3-must-read"><h2 style="--h:8">🔥 Top 3 (must read)<span class="rule"></span></h2><div class="card" style="--h:8"><button class="bm-btn" data-url="https://dev.to/mango7777/hcp-terraform-is-back-but-auto-apply-is-off-what-to-do-before-turning-it-on-1a1e" data-title="HCP Terraform Is Back, but Auto-Apply Is Off: What to Do Before Turning It On" data-source="" data-section="Top 3 (must read)" data-report="2026-12-24" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://dev.to/mango7777/hcp-terraform-is-back-but-auto-apply-is-off-what-to-do-before-turning-it-on-1a1e" target="_blank" rel="noopener">HCP Terraform Is Back, but Auto-Apply Is Off: What to Do Before Turning It On</a></h3><div class="meta">dev.to</div><div class="body">HashiCorp brought HCP Terraform back on December 15 at 05:33 UTC, with auto-apply turned off on every run and workspace. This follows security bulletin HCSEC-2026-64, an incident that began with malicious activity in HashiCorp&#x27;s CI system. <em>Why it matters:</em> If your team uses HCP Terraform, no change applies on its own until someone logs in and turns auto-apply back on.</div></div><a class="thumb" href="https://dev.to/mango7777/hcp-terraform-is-back-but-auto-apply-is-off-what-to-do-before-turning-it-on-1a1e" target="_blank" rel="noopener"><img src="img/6dfc4e12ddc33836.webp" alt="" loading="lazy"></a></div><div class="card" style="--h:8"><button class="bm-btn" data-url="https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/" data-title="Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all" data-source="" data-section="Top 3 (must read)" data-report="2026-12-24" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/" target="_blank" rel="noopener">Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all</a></h3><div class="meta">cncf.io</div><div class="body">AI made writing code cheap, so open source projects now get a flood of PRs, issues and security reports. The Kyverno team describes its answer: normal automation first, AI second, all inside a sandbox. <em>Why it matters:</em> Company teams can hit the same problem when AI writes PRs faster than people can review them.</div></div><a class="thumb" href="https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/" target="_blank" rel="noopener"><img src="img/9a8cb70de58de6ac.png" alt="" loading="lazy"></a></div><div class="card" style="--h:8"><button class="bm-btn" data-url="https://simonwillison.net/2026/Dec/23/boris-cherny/" data-title="Boris Cherny on how much code Claude writes at Anthropic" data-source="" data-section="Top 3 (must read)" data-report="2026-12-24" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://simonwillison.net/2026/Dec/23/boris-cherny/" target="_blank" rel="noopener">Boris Cherny on how much code Claude writes at Anthropic</a></h3><div class="meta">simonwillison.net</div><div class="body">Cherny, who started the Claude Code team, says Claude wrote a low single-digit percentage of merged code at Anthropic in February 2025, more than 80% fifteen months later, and nearly 100% today. The quote also starts to discuss the six-month roadmaps the team made in its early days. <em>Why it matters:</em> It is a useful data point for planning how your team adopts AI, but it comes from the company that makes the tool.</div></div><div class="thumb ph" style="--ph:131">S</div></div></section><section class="sec" id="tools-releases"><h2 style="--h:212">🛠 Tools &amp; releases<span class="rule"></span></h2><div class="card" style="--h:212"><button class="bm-btn" data-url="https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/" data-title="Kubernetes v1.38: Per-Pod PID Limits in Alpha" data-source="" data-section="Tools &amp; releases" data-report="2026-12-24" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/" target="_blank" rel="noopener">Kubernetes v1.38: Per-Pod PID Limits in Alpha</a></h3><div class="meta">kubernetes.io</div><div class="body">Each Pod can now set its own limit on process IDs. Before this, limits were set at the node level. It is still Alpha.</div></div><div class="thumb ph" style="--ph:335">K</div></div></section><section class="sec" id="ai-for-developers"><h2 style="--h:268">🤖 AI for developers<span class="rule"></span></h2><div class="card" style="--h:268"><button class="bm-btn" data-url="https://news.ycombinator.com/item?id=51019938" data-title="Tell HN: Claude is stopping my everything" data-source="" data-section="AI for developers" data-report="2026-12-24" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://news.ycombinator.com/item?id=51019938" target="_blank" rel="noopener">Tell HN: Claude is stopping my everything</a></h3><div class="meta">news.ycombinator.com</div><div class="body">The biggest discussion of the day, with 1588 points and 711 comments. The feed gives only the title, so open the thread for details.</div></div><div class="thumb ph" style="--ph:219">N</div></div><div class="card" style="--h:268"><button class="bm-btn" data-url="https://news.ycombinator.com/item?id=51027707" data-title="Tell HN: OpenAI is nerfing their models too, even with Daybreak" data-source="" data-section="AI for developers" data-report="2026-12-24" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://news.ycombinator.com/item?id=51027707" target="_blank" rel="noopener">Tell HN: OpenAI is nerfing their models too, even with Daybreak</a></h3><div class="meta">news.ycombinator.com</div><div class="body">A user claim that OpenAI models are getting weaker (469 points, 186 comments). Treat it as opinion, not proof.</div></div><div class="thumb ph" style="--ph:219">N</div></div></section><section class="sec" id="engineering-teams"><h2 style="--h:174">👔 Engineering &amp; teams<span class="rule"></span></h2><div class="card" style="--h:174"><button class="bm-btn" data-url="https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/" data-title="Remediating CVEs across the stack" data-source="" data-section="Engineering &amp; teams" data-report="2026-12-24" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/" target="_blank" rel="noopener">Remediating CVEs across the stack</a></h3><div class="meta">cncf.io</div><div class="body">Covers the work that comes when several CVEs (public security bugs) hit different layers of Kubernetes: find affected parts, test fixes, track upstream releases, and ship patches.</div></div><a class="thumb" href="https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/" target="_blank" rel="noopener"><img src="img/6102397dfaf9ea5f.jpg" alt="" loading="lazy"></a></div></section><section class="sec" id="for-me"><h2 style="--h:130">🎯 For me<span class="rule"></span></h2><div class="card" style="--h:130"><button class="bm-btn" data-url="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0" data-title="Node.js 27.0.0-alpha.0.5.0 (Alpha)" data-source="" data-section="For me" data-report="2026-12-24" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0" target="_blank" rel="noopener">Node.js 27.0.0-alpha.0.5.0 (Alpha)</a></h3><div class="meta">nodejs.org</div><div class="body">A new early build of Node.js 27. The feed has no change list, so check the release notes. As an alpha, it is for testing, not production.</div></div><a class="thumb" href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0" target="_blank" rel="noopener"><img src="img/2dff1ca936865aed.png" alt="" loading="lazy"></a></div><div class="para" style="--h:130">No strong match today for automation testing, React or TypeScript.</div></section><section class="sec" id="app-ideas-indie-builds"><h2 style="--h:48">💡 App ideas &amp; indie builds<span class="rule"></span></h2><div class="card" style="--h:48"><button class="bm-btn" data-url="https://www.adriankrebs.ch/hn-lab-sentiment/" data-title="Tracking HN sentiment on AI labs and their models" data-source="" data-section="App ideas &amp; indie builds" data-report="2026-12-24" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://www.adriankrebs.ch/hn-lab-sentiment/" target="_blank" rel="noopener">Tracking HN sentiment on AI labs and their models</a></h3><div class="meta">adriankrebs.ch</div><div class="body">Tracks how Hacker News users feel about AI labs and their models. <em>Problem:</em> it is hard to see the overall mood from hundreds of comments. <em>Inspiration:</em> the same idea could work for app reviews or support tickets.</div></div><a class="thumb" href="https://www.adriankrebs.ch/hn-lab-sentiment/" target="_blank" rel="noopener"><img src="img/2dddb68f85802e6d.png" alt="" loading="lazy"></a></div><div class="card" style="--h:48"><button class="bm-btn" data-url="https://github.com/erfanzar/inferrex" data-title="Inferrax" data-source="" data-section="App ideas &amp; indie builds" data-report="2026-12-24" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://github.com/erfanzar/inferrex" target="_blank" rel="noopener">Inferrax</a></h3><div class="meta">github.com</div><div class="body">An LLM engine built with Rust and Metal 4.1. The author says it runs a 95B MoE model in 23 GiB. <em>Problem:</em> large models need a lot of memory. <em>Inspiration:</em> lower memory use could make more local AI apps possible.</div></div><a class="thumb" href="https://github.com/erfanzar/inferrex" target="_blank" rel="noopener"><img src="img/caf11fb46704aa2d.png" alt="" loading="lazy"></a></div><div class="card" style="--h:48"><button class="bm-btn" data-url="https://pzlgames.com/games/rarewords/" data-title="Rarewords" data-source="" data-section="App ideas &amp; indie builds" data-report="2026-12-24" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://pzlgames.com/games/rarewords/" target="_blank" rel="noopener">Rarewords</a></h3><div class="meta">pzlgames.com</div><div class="body">A word game that asks how rare your vocabulary is. <em>Problem:</em> people are curious about their word level, and a normal test can be boring. <em>Inspiration:</em> one simple personal question can be a good hook for a learning app.</div></div><a class="thumb" href="https://pzlgames.com/games/rarewords/" target="_blank" rel="noopener"><img src="img/2ba4b5d289c83f40.jpg" alt="" loading="lazy"></a></div></section><section class="sec" id="try-this"><h2 style="--h:320">🎓 Try this<span class="rule"></span></h2><div class="card" style="--h:320"><button class="bm-btn" data-url="https://simonwillison.net/2026/Dec/23/datasette-edit/" data-title="Datasette Edit" data-source="" data-section="Try this" data-report="2026-12-24" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://simonwillison.net/2026/Dec/23/datasette-edit/" target="_blank" rel="noopener">Datasette Edit</a></h3><div class="meta">simonwillison.net</div><div class="body">Open <a href="https://edit.datasette.io/" target="_blank" rel="noopener">edit.datasette.io</a> and try it with a copy of a small SQLite file. It is a new way to use Datasette to create, change and clean SQLite databases. It grew out of Datasette Lite, which runs in the browser with WebAssembly.</div></div><div class="thumb ph" style="--ph:131">S</div></div></section></main>
+<footer><span>source: ../20261224-AI-news-reports.md</span>
+<a href="#" onclick="bmExport();return false;">Export bookmarks.json</a>
+<label>Import<input type="file" accept="application/json" style="display:none" onchange="bmImportFile(this)"></label>
+<span><kbd>&#8592;</kbd>/<kbd>&#8594;</kbd> change day</span></footer>
+<script>
+document.addEventListener('keydown',function(e){
+  if(e.metaKey||e.ctrlKey||e.altKey)return;
+  var b=document.body;
+  if(e.key==='ArrowLeft'&&b.dataset.prev)location.href=b.dataset.prev;
+  if(e.key==='ArrowRight'&&b.dataset.next)location.href=b.dataset.next;
+});
+
+var BM_KEY='ai-news-bookmarks-v1';
+function bmLoad(){try{return JSON.parse(localStorage.getItem(BM_KEY)||'{}');}catch(e){return {};}}
+function bmSave(o){localStorage.setItem(BM_KEY,JSON.stringify(o));}
+function bmEsc(s){var d=document.createElement('div');d.textContent=s||'';return d.innerHTML;}
+function bmToggle(btn){
+  var url=btn.dataset.url, bm=bmLoad();
+  if(bm[url]){
+    delete bm[url]; btn.classList.remove('active'); btn.textContent='\u2606';
+  }else{
+    bm[url]={title:btn.dataset.title,url:url,source:btn.dataset.source,
+      section:btn.dataset.section,report:btn.dataset.report,
+      saved:new Date().toISOString().slice(0,10)};
+    btn.classList.add('active'); btn.textContent='\u2605';
+  }
+  bmSave(bm);
+  if(document.body.dataset.page==='bookmarks') bmRender();
+}
+function bmMarkAll(){
+  var bm=bmLoad();
+  document.querySelectorAll('.bm-btn').forEach(function(btn){
+    if(bm[btn.dataset.url]){btn.classList.add('active'); btn.textContent='\u2605';}
+  });
+}
+function bmExport(){
+  var bm=bmLoad();
+  var list=Object.keys(bm).map(function(k){return bm[k];})
+    .sort(function(a,b){return (b.saved||'').localeCompare(a.saved||'');});
+  var blob=new Blob([JSON.stringify(list,null,2)+'\n'],{type:'application/json'});
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob); a.download='bookmarks.json';
+  document.body.appendChild(a); a.click(); a.remove();
+}
+function bmImportFile(input){
+  var f=input.files[0]; if(!f) return;
+  var reader=new FileReader();
+  reader.onload=function(){
+    try{
+      var list=JSON.parse(reader.result);
+      var bm=bmLoad();
+      list.forEach(function(it){ if(it && it.url) bm[it.url]=it; });
+      bmSave(bm); bmMarkAll();
+      if(document.body.dataset.page==='bookmarks') bmRender();
+      alert('Imported '+list.length+' bookmark(s).');
+    }catch(e){ alert('Could not read file: '+e.message); }
+  };
+  reader.readAsText(f);
+  input.value='';
+}
+function bmRender(){
+  var list=document.getElementById('bm-list');
+  if(!list) return;
+  var bm=bmLoad();
+  var items=Object.keys(bm).map(function(k){return bm[k];})
+    .sort(function(a,b){return (b.saved||'').localeCompare(a.saved||'');});
+  if(!items.length){
+    list.innerHTML='<p class="bm-empty">No bookmarks yet. Star an item on a report page.</p>';
+    return;
+  }
+  list.innerHTML=items.map(function(it){
+    var dom=''; try{ dom=new URL(it.url).hostname.replace(/^www\./,''); }catch(e){}
+    var meta=[it.source, dom, it.report?('from '+it.report):'', 'saved '+(it.saved||'')]
+      .filter(Boolean).join(' \u00b7 ');
+    return '<div class="card" style="--h:210"><div class="txt">'
+      +'<h3><a href="'+bmEsc(it.url)+'" target="_blank" rel="noopener">'+bmEsc(it.title)+'</a></h3>'
+      +'<div class="meta">'+bmEsc(meta)+'</div></div>'
+      +'<button class="bm-btn active" data-url="'+bmEsc(it.url)+'" onclick="bmToggle(this)" '
+      +'title="Remove bookmark">\u2605</button></div>';
+  }).join('');
+}
+bmMarkAll();
+bmRender();
+</script>
+</body></html>
