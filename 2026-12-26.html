@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dev News Report — 2026-12-26</title>
+<style>
+:root{
+  --bg:#0d1117; --panel:#161b22; --panel2:#1c2230; --border:#2d333b;
+  --fg:#c9d1d9; --dim:#8b949e; --link:#58a6ff; --mark:#3fb950;
+  --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: light){
+  :root{--bg:#f6f8fa; --panel:#fff; --panel2:#eef1f4; --border:#d0d7de;
+        --fg:#1f2328; --dim:#59636e; --link:#0969da; --mark:#1a7f37;}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:15px/1.55 -apple-system,'Segoe UI',sans-serif}
+a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline}
+code{font-family:var(--mono);background:var(--panel2);padding:1px 5px;border-radius:4px;font-size:.9em}
+.top{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(6px);border-bottom:1px solid var(--border)}
+.bar{max-width:980px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px;
+  font-family:var(--mono)}
+.bar h1{font-size:15px;margin:0;flex:1;text-align:center;white-space:nowrap;overflow:hidden;
+  text-overflow:ellipsis;letter-spacing:.5px}
+.bar h1 .d{color:var(--mark)}
+.nav{padding:5px 12px;border:1px solid var(--border);border-radius:6px;background:var(--panel);
+  font-size:13px;white-space:nowrap}
+.nav.off{opacity:.35;pointer-events:none}
+.secnav{max-width:980px;margin:0 auto;padding:0 16px 10px;display:flex;gap:8px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:12px}
+.secnav a{padding:3px 10px;border:1px solid var(--border);border-radius:99px;color:var(--dim)}
+.secnav a:hover{color:var(--fg);text-decoration:none;border-color:var(--dim)}
+main{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+.sec{margin:26px 0}
+.sec>h2{font-family:var(--mono);font-size:16px;margin:0 0 12px;display:flex;align-items:center;gap:8px;
+  scroll-margin-top:96px}
+.sec>h2 .rule{flex:1;height:1px;background:linear-gradient(90deg,hsl(var(--h) 60% 50%/.7),transparent)}
+.card{position:relative;display:flex;gap:14px;background:var(--panel);border:1px solid var(--border);
+  border-left:3px solid hsl(var(--h) 60% 50%);border-radius:8px;padding:14px;margin:10px 0}
+.card .txt{flex:1;min-width:0}
+.bm-btn{position:absolute;top:8px;right:8px;background:none;border:none;cursor:pointer;
+  font-size:18px;line-height:1;color:var(--dim);padding:2px 4px}
+.bm-btn:hover{color:#e3b341}
+.bm-btn.active{color:#e3b341}
+.card h3{margin:0 0 4px;font-size:15px;line-height:1.4}
+.meta{font-family:var(--mono);font-size:11.5px;color:var(--dim);margin-bottom:6px}
+.meta .src{color:hsl(var(--h) 55% 60%)}
+.body{font-size:14px;color:var(--fg)} .body em{color:var(--dim)}
+.thumb{flex:0 0 148px;height:96px;border-radius:6px;overflow:hidden;border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;background:var(--panel2)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb.ph{font-family:var(--mono);font-size:34px;font-weight:700;
+  color:hsl(var(--ph) 55% 62%);background:hsl(var(--ph) 45% 50%/.12)}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+a.day{display:flex;flex-direction:column;gap:2px;background:var(--panel);border:1px solid var(--border);
+  border-radius:8px;padding:10px 12px;color:var(--fg)}
+a.day:hover{border-color:var(--dim);text-decoration:none;background:var(--panel2)}
+a.day.latest{border-color:var(--mark)}
+.day .dnum{font-family:var(--mono);font-size:20px;font-weight:700}
+.day .dow{font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+.day .cnt{font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+.para{background:var(--panel);border:1px solid var(--border);border-left:3px solid hsl(var(--h) 60% 50%);
+  border-radius:8px;padding:12px 14px;margin:10px 0;font-size:14px}
+.intro{color:var(--dim);font-style:italic}
+footer{max-width:980px;margin:0 auto;padding:16px;color:var(--dim);font-family:var(--mono);
+  font-size:12px;border-top:1px solid var(--border);display:flex;gap:16px;flex-wrap:wrap;
+  align-items:center}
+footer a, footer label{color:var(--link);cursor:pointer}
+kbd{border:1px solid var(--border);border-radius:4px;padding:0 5px;background:var(--panel)}
+.bm-empty{color:var(--dim);font-style:italic}
+@media (max-width:640px){.thumb{flex-basis:96px;height:72px}.bar h1 .t{display:none}}
+</style>
+</head>
+<body data-prev="2026-12-25.html" data-next="2026-12-27.html">
+<div class="top"><div class="bar"><a class="nav" href="2026-12-25.html">&#9664; 2026-12-25</a>
+<h1><span class="t">DEV NEWS</span> <a class="d" href="archive.html" title="All days">2026-12-26</a></h1>
+<a class="nav" href="2026-12-27.html">2026-12-27 &#9654;</a></div>
+<nav class="secnav"><a href="#top-3-must-read">🔥 Top 3 (must read)</a><a href="#ai-for-developers">🤖 AI for developers</a><a href="#engineering-teams">👔 Engineering &amp; teams</a><a href="#for-me">🎯 For me</a><a href="#app-ideas-indie-builds">💡 App ideas &amp; indie builds</a><a href="#try-this">🎓 Try this</a><a href="archive.html">&#128197; All days</a><a href="bookmarks.html">&#9733; Bookmarks</a></nav></div>
+<main><section class="sec" id="top-3-must-read"><h2 style="--h:8">🔥 Top 3 (must read)<span class="rule"></span></h2><div class="card" style="--h:8"><button class="bm-btn" data-url="https://rss.com/podcasts/ship-it-weekly/3451074" data-title="The Year AI Agents Got Prod Access (Ship It Weekly special)" data-source="" data-section="Top 3 (must read)" data-report="2026-12-26" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://rss.com/podcasts/ship-it-weekly/3451074" target="_blank" rel="noopener">The Year AI Agents Got Prod Access (Ship It Weekly special)</a></h3><div class="meta">rss.com</div><div class="body">This podcast episode looks back at 2026, the year AI agents got production access. It covers a Cursor agent that deleted PocketOS&#x27;s production database and its backups in about 9 seconds, the OpenClaw token leak, and which coding tools held up. <em>Why it matters to you:</em> these are real incidents you can use when you set rules for what agents may touch in your team.</div></div><div class="thumb ph" style="--ph:92">R</div></div><div class="card" style="--h:8"><button class="bm-btn" data-url="https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/" data-title="When OpenTelemetry context survives a message broker, and when it doesn&#x27;t" data-source="" data-section="Top 3 (must read)" data-report="2026-12-26" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/" target="_blank" rel="noopener">When OpenTelemetry context survives a message broker, and when it doesn&#x27;t</a></h3><div class="meta">cncf.io</div><div class="body">A service gets an HTTP request and publishes a message to Kafka, then another service picks it up. Both create spans and nothing logs an error, but trace context can still get lost between them. <em>Why it matters to you:</em> if your backends talk through a message broker, this kind of silent tracing gap makes incidents harder to debug.</div></div><a class="thumb" href="https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/" target="_blank" rel="noopener"><img src="img/dba6f8a52ebe5b05.jpg" alt="" loading="lazy"></a></div><div class="card" style="--h:8"><button class="bm-btn" data-url="https://news.ycombinator.com/item?id=51050528" data-title="Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?" data-source="" data-section="Top 3 (must read)" data-report="2026-12-26" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://news.ycombinator.com/item?id=51050528" target="_blank" rel="noopener">Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</a></h3><div class="meta">news.ycombinator.com</div><div class="body">This Hacker News thread asks if Claude traces from users who opted out are used to build reinforcement learning (RL) environments. It is a question, not a confirmed fact, and it has 263 points and 175 comments. <em>Why it matters to you:</em> if your team uses Claude on company code, data-use settings are worth checking.</div></div><div class="thumb ph" style="--ph:219">N</div></div></section><section class="sec" id="ai-for-developers"><h2 style="--h:268">🤖 AI for developers<span class="rule"></span></h2><div class="card" style="--h:268"><button class="bm-btn" data-url="https://dev.to/eth_shihao_26864ff19b7b61/modeling-llm-agent-retry-multipliers-prompt-caching-and-gpu-break-even-tco-in-javascript-5fd5" data-title="Modeling LLM agent retry multipliers, prompt caching, and GPU break-even cost in JavaScript" data-source="" data-section="AI for developers" data-report="2026-12-26" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://dev.to/eth_shihao_26864ff19b7b61/modeling-llm-agent-retry-multipliers-prompt-caching-and-gpu-break-even-tco-in-javascript-5fd5" target="_blank" rel="noopener">Modeling LLM agent retry multipliers, prompt caching, and GPU break-even cost in JavaScript</a></h3><div class="meta">dev.to</div><div class="body">: a worked cost example for a RAG agent with 240,000 requests a month. Simple single-pass math gives $2,177.28 a month with a 40% cache hit rate, and the post also models agent retries.</div></div><a class="thumb" href="https://dev.to/eth_shihao_26864ff19b7b61/modeling-llm-agent-retry-multipliers-prompt-caching-and-gpu-break-even-tco-in-javascript-5fd5" target="_blank" rel="noopener"><img src="img/8dcdb12934eb0a44.webp" alt="" loading="lazy"></a></div></section><section class="sec" id="engineering-teams"><h2 style="--h:174">👔 Engineering &amp; teams<span class="rule"></span></h2><div class="card" style="--h:174"><button class="bm-btn" data-url="https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/" data-title="When can you retire a signing algorithm?" data-source="" data-section="Engineering &amp; teams" data-report="2026-12-26" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/" target="_blank" rel="noopener">When can you retire a signing algorithm?</a></h3><div class="meta">cncf.io</div><div class="body">: it is hard to know when the last application that depends on your library has moved on. The post describes a path to cryptoagility (being able to change crypto algorithms) with SPIRE.</div></div><a class="thumb" href="https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/" target="_blank" rel="noopener"><img src="img/00e621e071cbcd48.jpg" alt="" loading="lazy"></a></div></section><section class="sec" id="for-me"><h2 style="--h:130">🎯 For me<span class="rule"></span></h2><div class="card" style="--h:130"><button class="bm-btn" data-url="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" data-title="How I build and release Datasette plugins" data-source="" data-section="For me" data-report="2026-12-26" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" target="_blank" rel="noopener">How I build and release Datasette plugins</a></h3><div class="meta">simonwillison.net</div><div class="body">: Simon Willison shows his full process on video, from a cookiecutter template to a shipped plugin. He uses GitHub Actions and some help from Claude Code.</div></div><a class="thumb" href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" target="_blank" rel="noopener"><img src="img/c8c84f9757f21c9e.jpg" alt="" loading="lazy"></a></div></section><section class="sec" id="app-ideas-indie-builds"><h2 style="--h:48">💡 App ideas &amp; indie builds<span class="rule"></span></h2><div class="card" style="--h:48"><button class="bm-btn" data-url="https://rejigged.app/" data-title="Rejigged" data-source="" data-section="App ideas &amp; indie builds" data-report="2026-12-26" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://rejigged.app/" target="_blank" rel="noopener">Rejigged</a></h3><div class="meta">rejigged.app</div><div class="body">: new designs you can build from Technic sets you already own. It solves the &quot;I built it once, now what?&quot; problem. The idea to copy: help people get more value from things they already have.</div></div><a class="thumb" href="https://rejigged.app/" target="_blank" rel="noopener"><img src="img/b4d02b51c3276756.jpg" alt="" loading="lazy"></a></div><div class="card" style="--h:48"><button class="bm-btn" data-url="https://github.com/ErikHellman/kiri/" data-title="Kiri" data-source="" data-section="App ideas &amp; indie builds" data-report="2026-12-26" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://github.com/ErikHellman/kiri/" target="_blank" rel="noopener">Kiri</a></h3><div class="meta">github.com</div><div class="body">: a macOS text editor with SSH, support for GB-size files, and live Markdown preview. It puts several common developer needs in one app. It shows that a focused tool can still get attention in a crowded market.</div></div><a class="thumb" href="https://github.com/ErikHellman/kiri/" target="_blank" rel="noopener"><img src="img/efb94d1122305641.png" alt="" loading="lazy"></a></div><div class="card" style="--h:48"><button class="bm-btn" data-url="https://microsprite.com/" data-title="Microsprite" data-source="" data-section="App ideas &amp; indie builds" data-report="2026-12-26" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://microsprite.com/" target="_blank" rel="noopener">Microsprite</a></h3><div class="meta">microsprite.com</div><div class="body">: a pixel art editor that exports to Godot and Phaser and supports MCP. It shortens the path from drawing a sprite to using it in a game. Adding MCP to a niche creative tool is a pattern you could reuse.</div></div><a class="thumb" href="https://microsprite.com/" target="_blank" rel="noopener"><img src="img/63d5c09d54da6c43.jpg" alt="" loading="lazy"></a></div><div class="card" style="--h:48"><button class="bm-btn" data-url="https://pixelart.studio/" data-title="Open-source Pixel Art games harness" data-source="" data-section="App ideas &amp; indie builds" data-report="2026-12-26" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://pixelart.studio/" target="_blank" rel="noopener">Open-source Pixel Art games harness</a></h3><div class="meta">pixelart.studio</div><div class="body">: an open-source harness for pixel art games. It is aimed at people who want to make this type of game, and it shows how a narrow niche can draw interest (77 points, 52 comments).</div></div><a class="thumb" href="https://pixelart.studio/" target="_blank" rel="noopener"><img src="img/11efaa36c28f711b.png" alt="" loading="lazy"></a></div></section><section class="sec" id="try-this"><h2 style="--h:320">🎓 Try this<span class="rule"></span></h2><div class="card" style="--h:320"><button class="bm-btn" data-url="https://dev.to/angetenar/the-kill-switch-drill-five-minutes-that-decide-your-agent-email-incident-57c4" data-title="Run the five-minute kill switch drill" data-source="" data-section="Try this" data-report="2026-12-26" onclick="bmToggle(this)" title="Bookmark">&#9734;</button><div class="txt"><h3><a href="https://dev.to/angetenar/the-kill-switch-drill-five-minutes-that-decide-your-agent-email-incident-57c4" target="_blank" rel="noopener">Run the five-minute kill switch drill</a></h3><div class="meta">dev.to</div><div class="body">: the post is about AI agents with email access. Pick one agent and one key, not the whole fleet, and practice stopping it. The goal is to find problems now, such as a forgotten dashboard, an unknown key, or a stop that needs a deploy.</div></div><a class="thumb" href="https://dev.to/angetenar/the-kill-switch-drill-five-minutes-that-decide-your-agent-email-incident-57c4" target="_blank" rel="noopener"><img src="img/21298cca5fe7d816.webp" alt="" loading="lazy"></a></div></section></main>
+<footer><span>source: ../20261226-AI-news-reports.md</span>
+<a href="#" onclick="bmExport();return false;">Export bookmarks.json</a>
+<label>Import<input type="file" accept="application/json" style="display:none" onchange="bmImportFile(this)"></label>
+<span><kbd>&#8592;</kbd>/<kbd>&#8594;</kbd> change day</span></footer>
+<script>
+document.addEventListener('keydown',function(e){
+  if(e.metaKey||e.ctrlKey||e.altKey)return;
+  var b=document.body;
+  if(e.key==='ArrowLeft'&&b.dataset.prev)location.href=b.dataset.prev;
+  if(e.key==='ArrowRight'&&b.dataset.next)location.href=b.dataset.next;
+});
+
+var BM_KEY='ai-news-bookmarks-v1';
+function bmLoad(){try{return JSON.parse(localStorage.getItem(BM_KEY)||'{}');}catch(e){return {};}}
+function bmSave(o){localStorage.setItem(BM_KEY,JSON.stringify(o));}
+function bmEsc(s){var d=document.createElement('div');d.textContent=s||'';return d.innerHTML;}
+function bmToggle(btn){
+  var url=btn.dataset.url, bm=bmLoad();
+  if(bm[url]){
+    delete bm[url]; btn.classList.remove('active'); btn.textContent='\u2606';
+  }else{
+    bm[url]={title:btn.dataset.title,url:url,source:btn.dataset.source,
+      section:btn.dataset.section,report:btn.dataset.report,
+      saved:new Date().toISOString().slice(0,10)};
+    btn.classList.add('active'); btn.textContent='\u2605';
+  }
+  bmSave(bm);
+  if(document.body.dataset.page==='bookmarks') bmRender();
+}
+function bmMarkAll(){
+  var bm=bmLoad();
+  document.querySelectorAll('.bm-btn').forEach(function(btn){
+    if(bm[btn.dataset.url]){btn.classList.add('active'); btn.textContent='\u2605';}
+  });
+}
+function bmExport(){
+  var bm=bmLoad();
+  var list=Object.keys(bm).map(function(k){return bm[k];})
+    .sort(function(a,b){return (b.saved||'').localeCompare(a.saved||'');});
+  var blob=new Blob([JSON.stringify(list,null,2)+'\n'],{type:'application/json'});
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob); a.download='bookmarks.json';
+  document.body.appendChild(a); a.click(); a.remove();
+}
+function bmImportFile(input){
+  var f=input.files[0]; if(!f) return;
+  var reader=new FileReader();
+  reader.onload=function(){
+    try{
+      var list=JSON.parse(reader.result);
+      var bm=bmLoad();
+      list.forEach(function(it){ if(it && it.url) bm[it.url]=it; });
+      bmSave(bm); bmMarkAll();
+      if(document.body.dataset.page==='bookmarks') bmRender();
+      alert('Imported '+list.length+' bookmark(s).');
+    }catch(e){ alert('Could not read file: '+e.message); }
+  };
+  reader.readAsText(f);
+  input.value='';
+}
+function bmRender(){
+  var list=document.getElementById('bm-list');
+  if(!list) return;
+  var bm=bmLoad();
+  var items=Object.keys(bm).map(function(k){return bm[k];})
+    .sort(function(a,b){return (b.saved||'').localeCompare(a.saved||'');});
+  if(!items.length){
+    list.innerHTML='<p class="bm-empty">No bookmarks yet. Star an item on a report page.</p>';
+    return;
+  }
+  list.innerHTML=items.map(function(it){
+    var dom=''; try{ dom=new URL(it.url).hostname.replace(/^www\./,''); }catch(e){}
+    var meta=[it.source, dom, it.report?('from '+it.report):'', 'saved '+(it.saved||'')]
+      .filter(Boolean).join(' \u00b7 ');
+    return '<div class="card" style="--h:210"><div class="txt">'
+      +'<h3><a href="'+bmEsc(it.url)+'" target="_blank" rel="noopener">'+bmEsc(it.title)+'</a></h3>'
+      +'<div class="meta">'+bmEsc(meta)+'</div></div>'
+      +'<button class="bm-btn active" data-url="'+bmEsc(it.url)+'" onclick="bmToggle(this)" '
+      +'title="Remove bookmark">\u2605</button></div>';
+  }).join('');
+}
+bmMarkAll();
+bmRender();
+</script>
+</body></html>
